@@ -1,0 +1,5 @@
+OpenOCD, the Open On-Chip Debugger has been created by Dominic Rath as part of a [diploma](http://openocd.sourceforge.net/documentation/thesis/) thesis at the [University of Applied Sciences, FH-Augsburg](http://www.fh-augsburg.de/). For other material presented on this site, see the respective notes of authorship.
+
+All information and software available on this website is provided AS IS, without any warranty, either express or implied, including, but not limited to, the implied warranties of merchantability, fitness for a particular purpose or non-infringement, other than those warranties which are imposed by and incapable of exclusion, restriction or modification under the laws applicable to this agreement.
+
+The original project lives on [Sourceforge.net](http://openocd.sourceforge.net/about/)
